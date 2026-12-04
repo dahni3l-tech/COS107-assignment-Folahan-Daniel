@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>COS107 Group Project &mdash; 26/1107</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+ <!--This part is the header-->
+    <header>
+        <h1>Folahan Daniel - COS107</h1>
+        <p>Department of Computer Science - 2026/2027 Session</p>
+
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#members">Group Members</a></li>
+                <li><a href="#media">Media</a></li>
+                <li><a href="#register">Registration Form</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--wasn't really sure wether i'd call this home or about but it's ok-->
+        <section id="home">
+            <h2>Welcome to Our Group Page</h2>
+            <p>
+                This page shows our COS107 group project. It contains information about
+                our members, multimedia elements, a registration form, and useful links.
+                All content is built with pure HTML5 semantic tags.
+            </p>
+        </section>
+        <section id="members">
+            <h2>Group Members</h2>
+            <table border="1" cellpadding="8" cellspacing="0">
+                <caption>COS107 Group 26/1107 &mdash; Member List</caption>
+                <thead>
+                    <tr>
+                        <th>S/N</th>
+                        <th>Name</th>
+                        <th>Matric Number</th>
+                        <th>Department</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr><td>1</td><td>Folahan Daniel Adekunle</td><td>26/1107</td><td>Computer Science</td></tr>
+                    <tr><td>2</td><td>Ezike Emeka Martins</td><td>26/0314</td><td>Computer Science</td></tr>
+                    <tr><td>3</td><td>Ezike Prosper Chisom</td><td>26/1698</td><td>Computer Science</td></tr>
+                    <tr><td>4</td><td>Fagbemi Eniola Olawunmi</td><td>26/1752</td><td>Computer Science</td></tr>
+                    <tr><td>5</td><td>Fasakin Anuoluwa Deborah</td><td>26/1534</td><td>Computer Science</td></tr>
+                    <tr><td>6</td><td>Fateye Olalekan Praise</td><td>26/1747</td><td>Computer Science</td></tr>
+                    <tr><td>7</td><td>Famoroti Tobiloba Samuel</td><td>26/0689</td><td>Computer Science</td></tr>
+                    <tr><td>8</td><td>Fekoya Toluwalase Oluwaseunfunmi</td><td>26/0658</td><td>Computer Science</td></tr>
+                    <tr><td>9</td><td>Folorunsho Ayommide Joel</td><td>26/0646</td><td>Computer Science</td></tr>
+                    <tr><td>10</td><td>Gbadebo Favour Iretomiwa</td><td>26/2239</td><td>Computer Science</td></tr>
+                </tbody>
+            </table>
+            <p><a href="#home">Back to top</a></p>
+        </section>
+
+        <!-- Audio/video is here -->
+        <section id="media">
+            <h2>Multimedia Elements</h2>
+
+            <article>
+                <h3>Audio Clip</h3>
+                <p>Listen to our group's audio recording below:</p>
+                <audio controls>
+                    <source src="./paulyudin-motivation-motivation-music-573993.mp3" type="audio/mpeg">
+                </audio>
+            </article>
+
+            <article>
+                <h3>Video Clip</h3>
+                <p>Watch our group's video presentation below:</p>
+                <video controls width="480" height="270">
+                    <source src="./216019_medium.mp4" type="video/mp4">
+                    
+                </video>
+            </article>
+
+            <p><a href="#home">Back to top</a></p>
+        </section>
+
+        <!-- FORM -->
+        <section id="register">
+            <h2>Registration Form</h2>
+            <form action="#" method="post">
+
+                <fieldset>
+                    <legend>Personal Information</legend>
+
+                    <label for="fullname">Full Name:</label><br>
+                    <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required><br><br>
+
+                    <label for="email">Email Address:</label><br>
+                    <input type="email" id="email" name="email" placeholder="you@example.com" required><br><br>
+
+
+                    <label for="phone">Phone Number:</label><br>
+                    <input type="tel" id="phone" name="phone" placeholder="09012345678"><br><br>
+
+                    <label for="dob">Date of Birth:</label><br>
+                    <input type="date" id="dob" name="dob"><br><br>
+
+                    <label>Gender:</label><br>
+                    <input type="radio" id="male" name="gender" value="male">
+                    <label for="male">Male</label>
+                    <input type="radio" id="female" name="gender" value="female">
+                    <label for="female">Female</label><br><br>
+
+                    <label for="department">Department:</label><br>
+                    <select id="department" name="department" required>
+                        <!--This disabled selected hidden is so the selct department doesn't show like another option-->>
+                        <option value="" disabled selected hidden>Select Department</option>
+                        <option value="cs-group5">Computer Science GROUP5</option>
+                        <option value="cs-group1">Computer Science GROUP 1</option>
+                        <option value="cs-group1b">Computer Science Group 1</option>
+                    </select><br><br>
+
+                    <label>Hobbies:</label><br>
+                    <input type="checkbox" id="reading" name="hobbies" value="reading">
+                    <label for="reading">Reading</label>
+                    <input type="checkbox" id="coding" name="hobbies" value="coding">
+                    <label for="coding">Coding</label>
+                    <input type="checkbox" id="sports" name="hobbies" value="sports">
+                    <label for="sports">Sports</label><br><br>
+
+                    <label for="bio">Short Bio:</label><br>
+                    <textarea id="bio" name="bio" rows="4" cols="40" placeholder="Tell us about yourself..."></textarea><br><br>
+
+                    <label for="photo">Upload Photo:</label><br>
+                    <input type="file" id="photo" name="photo" accept="image/*"><br><br>
+
+                    <input type="submit" value="Submit">
+                </fieldset>
+
+            </form>
+            <p><a href="#home">Back to top</a></p>
+        </section>
+
+        <!-- Contact me thru this -->
+        <section id="contact">
+            <h2>Contact </h2>
+            <address>
+                COS107 Group Project<br>
+                Department of Computer Science<br>
+                Email: <a href="mailto:danielfolahan2@gmail.com">Email mee</a><br>
+                Phone: 09033966916
+            </address>
+            <p><a href="#home">Back to top</a></p>
+        </section>
+
+    </main>
+
+    <!--This is the footer section sir-->
+    <footer>
+        <p>&copy; 2026 COS107 Group 26/1107. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
